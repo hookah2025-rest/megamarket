@@ -1,0 +1,49 @@
+project_id = "beydaruokdehcicvxpgs"
+
+[functions.leads-chat]
+verify_jwt = false
+
+[functions.external-api]
+verify_jwt = false
+
+[functions.wmaster-api]
+verify_jwt = false
+
+[functions.wmaster-auth]
+verify_jwt = false
+
+[functions.sync-chat-messages]
+verify_jwt = false
+
+[functions.sync-crm-clients]
+verify_jwt = false
+
+[functions.public-products]
+verify_jwt = false
+
+[functions.save-order]
+verify_jwt = false
+
+[functions.create-delivery]
+verify_jwt = false
+
+[functions.create-crm-client]
+verify_jwt = false
+
+[functions.web-chat]
+verify_jwt = false
+
+[functions.register-client]
+verify_jwt = false
+
+[functions.create-ecommerce-order]
+verify_jwt = false
+
+[functions.update-order-status]
+verify_jwt = false
+
+[functions.yoomoney-callback]
+verify_jwt = false
+
+[functions.ecommerce-api]
+verify_jwt = false
